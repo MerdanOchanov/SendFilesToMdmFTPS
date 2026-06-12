@@ -1,0 +1,16 @@
+node_modules/
+.env
+*.log
+logs.txt
+
+# Generated integration artifacts
+*.csv
+*.xlsm
+*.xlsx
+*.xls
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
